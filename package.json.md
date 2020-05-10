@@ -63,9 +63,11 @@
   "dependencies": {
     "bootstrap": "^4.4.1",
     "child_process": "^1.0.2",
+    "discord-rich-presence": "0.0.8",
     "electron-dl": "^3.0.0",
     "electron-is-dev": "^1.2.0",
     "electron-log": "^4.1.2",
+    "electron-reload": "^1.5.0",
     "electron-updater": "^4.3.1",
     "fs": "0.0.1-security",
     "http": "0.0.1-security",
